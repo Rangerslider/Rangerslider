@@ -3,9 +3,9 @@
 <p align="center"><b>Software Engineer @ Adfinix · Rich Media & Ad Tech · Interactive, Data-Driven & AI-Powered Ads</b></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ishmoth-ura-nuri/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="https://codeforces.com/profile/Ranger_Slider"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
-  <a href="https://leetcode.com/Ranger_Nuri/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+  <a href="https://www.linkedin.com/in/ishmoth-ura-nuri/"><img src="assets/btn-linkedin.svg" alt="LinkedIn"/></a>
+  <a href="https://codeforces.com/profile/Ranger_Slider"><img src="assets/btn-codeforces.svg" alt="Codeforces"/></a>
+  <a href="https://leetcode.com/Ranger_Nuri/"><img src="assets/btn-leetcode.svg" alt="LeetCode"/></a>
 </p>
 
 ---
