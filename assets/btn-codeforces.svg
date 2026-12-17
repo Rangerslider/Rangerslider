@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 146 32" width="146" height="32" role="img" aria-label="Codeforces">
+<style>.f{animation:f 6s linear infinite}@keyframes f{to{transform:translateX(-292px)}}@media(prefers-reduced-motion:reduce){.f{animation:none}}</style>
+<linearGradient id="g"><stop offset="0.000" stop-color="#0E7C86"/><stop offset="0.333" stop-color="#2563EB"/><stop offset="0.667" stop-color="#15803D"/><stop offset="1.000" stop-color="#0E7C86"/></linearGradient>
+<linearGradient id="h" href="#g" gradientUnits="userSpaceOnUse" x1="0" x2="292" spreadMethod="repeat"/>
+<clipPath id="c"><rect width="146" height="32" rx="6"/></clipPath>
+<g clip-path="url(#c)"><rect class="f" width="584" height="32" fill="url(#h)"/></g>
+<g fill="#fff"><rect x="14" y="13" width="4" height="10" rx="1"/><rect x="20" y="9" width="4" height="14" rx="1"/><rect x="26" y="15" width="4" height="8" rx="1"/><text x="38" y="20.5" textLength="94" font-family="Verdana,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700">CODEFORCES</text></g>
+</svg>
