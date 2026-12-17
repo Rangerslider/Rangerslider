@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 32" width="108" height="32" role="img" aria-label="LinkedIn">
+<style>.f{animation:f 6s linear infinite}@keyframes f{to{transform:translateX(-216px)}}@media(prefers-reduced-motion:reduce){.f{animation:none}}</style>
+<linearGradient id="g"><stop offset="0.000" stop-color="#0A66C2"/><stop offset="0.333" stop-color="#6D3BD1"/><stop offset="0.667" stop-color="#0A7EA4"/><stop offset="1.000" stop-color="#0A66C2"/></linearGradient>
+<linearGradient id="h" href="#g" gradientUnits="userSpaceOnUse" x1="0" x2="216" spreadMethod="repeat"/>
+<clipPath id="c"><rect width="108" height="32" rx="6"/></clipPath>
+<g clip-path="url(#c)"><rect class="f" width="432" height="32" fill="url(#h)"/></g>
+<g fill="#fff"><text x="16" y="20.5" textLength="76" font-family="Verdana,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700">LINKEDIN</text></g>
+</svg>
