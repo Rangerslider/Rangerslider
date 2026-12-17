@@ -1,6 +1,6 @@
-<a href="https://www.linkedin.com/in/ishmoth-ura-nuri/"><img src="assets/header.svg" width="100%" alt="Ishmoth Ura Nuri, software engineer for rich media and AdTech"/></a>
+<h1 align="center">Hi, I'm Ishmoth Ura Nuri 👋</h1>
 
-<h3 align="center">Software Engineer @ Adfinix · Rich Media & Ad Tech · Interactive, Data-Driven & AI-Powered Ads</h3>
+<p align="center"><b>Software Engineer @ Adfinix · Rich Media & Ad Tech · Interactive, Data-Driven & AI-Powered Ads</b></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ishmoth-ura-nuri/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
